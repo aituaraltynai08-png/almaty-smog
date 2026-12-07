@@ -1,6 +1,7 @@
 # Almaty's Winter Smog: When It Happens, What Drives It, and Can We Predict It?
 
 CSS 330 Final Project: From Raw Data to Data Story
+
 Team: Aiym Suley, Altynay Aituar
 Audience: Almaty Akimat, Department of Ecology
 
