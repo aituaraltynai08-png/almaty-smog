@@ -1,0 +1,3 @@
+,MAE,RMSE,R2
+Baseline (tomorrow = today),8.88,15.17,0.59
+Random Forest,7.04,11.56,0.76
